@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amykode — Ideas que funcionan</title>
+    <meta
+      name="description"
+      content="Amykode desarrolla software a medida, sistemas de facturación, inventarios, recursos humanos y payroll, aplicaciones móviles y plataformas web. Tu idea, en buenas manos."
+    />
+    <meta name="theme-color" content="#080F1A" />
+    <meta property="og:title" content="Amykode — Ideas que funcionan" />
+    <meta property="og:description" content="Transformamos tus ideas en soluciones digitales. Tu idea, en buenas manos." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Aplica el tema antes del primer render para evitar parpadeos -->
+    <script>
+      (function () {
+        var root = document.documentElement
+        var theme = 'dark'
+        try {
+          var stored = localStorage.getItem('amykode-theme')
+          if (stored === 'light' || stored === 'dark') theme = stored
+          else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) theme = 'light'
+        } catch (e) {}
+        root.setAttribute('data-theme', theme)
+        root.style.colorScheme = theme
+      })()
+    </script>
+    <!-- Entrada única del hero (tasteskill motion.md): marca html.m-enter durante 700 ms -->
+    <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

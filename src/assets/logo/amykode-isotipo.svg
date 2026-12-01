@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 148 122">
+  <title>Amykode</title>
+  <!-- Isotipo oficial de Amykode, vectorizado desde amykode-logo-transparent.png -->
+  <defs>
+    <linearGradient id="amykode-iso" x1="55" y1="40" x2="135" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8A2EFC"/>
+      <stop offset=".3" stop-color="#6A5AF9"/>
+      <stop offset=".6" stop-color="#3F86FD"/>
+      <stop offset="1" stop-color="#129FFE"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#amykode-iso)" d="M65.85 72.81L46.47 79.48L65.58 49.78A9.13 9.13 0 0 1 81.08 50.01L118.76 112.61A14.88 14.88 0 0 0 144.24 97.27L92.22 10.84A21.56 21.56 0 0 0 55.62 10.3L3.22 91.72A18.06 18.06 0 0 0 24.28 118.57L75.53 100.94A14.88 14.88 0 0 0 65.85 72.81Z"/>
+</svg>

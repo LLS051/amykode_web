@@ -1,0 +1,56 @@
+/* ==========================================================================
+   Amykode — Ajustes responsive globales
+   Cada componente define además sus propios breakpoints en su <style scoped>.
+   Breakpoints: 1200 · 960 · 720 · 480
+   ========================================================================== */
+
+@media (max-width: 1200px) {
+  :root {
+    --container: 1080px;
+  }
+}
+
+@media (max-width: 960px) {
+  :root {
+    --header-h: 64px;
+  }
+
+  .section-lead {
+    font-size: var(--fs-base);
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --gutter: 1.25rem;
+  }
+
+  .section-header {
+    margin-bottom: 2.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --gutter: 1rem;
+  }
+
+  .btn {
+    padding: 0 1.15rem;
+  }
+
+  .btn-lg {
+    --btn-h: 50px;
+    padding: 0 1.4rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* Dispositivos táctiles: sin efectos dependientes de hover */
+@media (hover: none) {
+  .btn-primary:hover,
+  .btn-secondary:hover,
+  .btn-lime:hover {
+    transform: none;
+  }
+}
